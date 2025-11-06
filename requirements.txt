@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+SQLAlchemy>=2.0
+psycopg2-binary
+alembic
+python-multipart
+passlib[bcrypt]
+PyJWT
