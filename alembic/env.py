@@ -31,7 +31,11 @@ def run_migrations_online():
         configuration, prefix="sqlalchemy.", poolclass=pool.NullPool, url=settings.DATABASE_URL
     )
     with connectable.connect() as connection:
-        context.configure(connection=connection, target_metadata=target_metadata)
+        context.configure(
+            connection=connection, 
+            target_metadata=target_metadata,
+            render_as_batch=True  # Enable batch mode for SQLite
+        )
         with context.begin_transaction():
             context.run_migrations()
 

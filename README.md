@@ -214,7 +214,7 @@ After running the seed script, you can login with these default users:
 | Role | Email | Password | Description |
 |------|-------|----------|-------------|
 | **SUPER_ADMIN** | admin@hostel.com | admin123 | Full system access |
-| **ADMIN** | admin1@hostel.com | admin123 | Hostel management |
+| **ADMIN** |   | admin123 | Hostel management |
 | **SUPERVISOR** | supervisor1@hostel.com | super123 | Maintenance & attendance |
 | **STUDENT** | student1@hostel.com | student123 | Reviews & complaints |
 | **STUDENT** | student2@hostel.com | student123 | Reviews & complaints |
